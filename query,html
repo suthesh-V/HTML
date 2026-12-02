@@ -1,0 +1,11 @@
+<head>
+    <title>Query selector</title>
+</head>
+<body>
+    <p class="item">Abc</p>
+    <p class="item">def</p>
+    <script>
+    console.log(document.querySelector(".item").textContent);
+    console.log(document.querySelectorAll(".item").length);
+</script>
+</body>
