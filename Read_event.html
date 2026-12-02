@@ -1,0 +1,14 @@
+<head>
+    <title>Reading Event Handler</title>
+    <script>
+        const input=document.getElementById("name");
+        input.addEventListener("input", function(e) {
+            console.log(e.target.value);
+        });
+    </script>
+</head>
+<body>
+    <center>
+    <input id="name">
+    </center>
+</body>
