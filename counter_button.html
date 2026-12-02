@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <title>Counter Button</title>
+    </head>
+    <body>
+        <h2>Counter: <span id="count">0</span></h2>
+        <button onclick="increase()">+</button>
+        <button onclick="decrease()">-</button>
+        <button onclick="reset()">reset</button>
+
+        <script>
+            let number=0;
+            function increase() {
+                number++;
+                document.getElementById("count").innerHTML=number;
+            }
+
+            function decrease() {
+                number--;
+                document.getElementById("count").innerHTML=number;
+            }
+
+            function reset() {
+                number=0;
+                document.getElementById("count").innerHTML=number;
+            }
+        </script>
+    </body>
+</html>
