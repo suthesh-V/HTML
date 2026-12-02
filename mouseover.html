@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <title>Mouse over two</title>
+    </head>
+    <body>
+        <center>
+        <button id="btn">Click Me!</button>
+    <script>
+        let button =document.querySelector("#btn");
+
+    button.addEventListener("click", function() {
+        alert("Button Clicked");
+    });
+    
+    button.addEventListener("mouseover", function() {
+        button.style.backgroundcolor="yellow";
+    });
+    button.addEventListener("mouseout", function() {
+        button.style.backgroundcolor="white";
+    });
+    </script>
+        </center>
+    </body>
+</html>
