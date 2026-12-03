@@ -1,0 +1,14 @@
+<body>
+  
+        <ul id="users"></ul>
+  
+<script>
+    const names = ["Anu","Suji","Ravi"];
+    const ul = document.getElementById("users");
+    names.forEach(name => {
+        const li = document.createElement("li");
+        li.textContent= name;
+        ul.appendChild(li);
+    });
+</script>
+</body>
