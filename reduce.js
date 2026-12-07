@@ -1,0 +1,3 @@
+const prices =  [100,200,300,400];
+const total = prices.reduce((sum,price) => sum + price,0); 
+console.log("Total: ",total);
