@@ -1,0 +1,25 @@
+<head>
+    <title>Valid Length</title>
+</head>
+<body>
+    <center>
+    <form id="myform">
+    <label>Name: <input type="text" id="username" placeholder="Enter the username"></label>
+    <button type="submit">Submit</button>
+    </form>
+    <p id="msg"></p>
+    </center>
+<script>
+    document.querySelector("#myform").addEventListener("submit", function(e){
+        e.preventDefault();
+
+        let username = document.querySelector("#username").value;
+
+        if (username.length<5) {
+            document.querySelector("#msg").textContent="Minimum 5 character is required";
+        } else {
+            document.querySelector("#msg").textContent="Valid Username";
+        }
+    });
+</script>
+</body>
