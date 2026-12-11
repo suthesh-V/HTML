@@ -1,0 +1,14 @@
+<body>
+    <center>
+        <p id="txt">Secret Message</p>
+        <button id="hidebtn">Hide</button>
+    </center>
+<script>
+    const text = document.getElementById("txt");
+    const button = document.getElementById("hidebtn");
+
+    button.addEventListener("click",() => {
+        text.style.display = "none";
+    });
+</script>
+</body>
