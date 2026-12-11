@@ -1,0 +1,14 @@
+<body>
+    <center>
+        <button id="addbtn">Add Paragraph</button>
+    </center>
+<script>
+    const btn = document.getElementById("addbtn");
+
+    btn.addEventListener("click",() => {
+        const newPara = document.createElement("p");
+        newPara.textContent = "This Paragraph was Added JS content.";
+        document.body.appendChild(newPara);
+    });
+</script>
+</body>
