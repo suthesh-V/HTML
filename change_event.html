@@ -1,0 +1,16 @@
+<body>
+    <center>
+        <select id="colorSelect">
+            <option value="red">Red</option>
+            <option value="green">Green</option>
+            <option value="blue">Blue</option>
+        </select>
+    </center>
+<script>
+    const select = document.getElementById("colorSelect");
+
+    select.addEventListener("change",() => {
+        document.body.style.backgroundColor = select.value;
+    });
+</script>
+</body>
