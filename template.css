@@ -1,0 +1,68 @@
+.head{
+    display: flex;
+    height: 30px;
+    padding: 10px 10px 10px 10px;
+    background-color: rgb(188, 173, 230);
+    justify-content: space-between;
+}
+
+#sp{
+    color: whitesmoke;
+    font-style: italic;
+    justify-items: left;
+}
+
+.di{
+    display: grid;
+    height: 300px;
+    color: white;
+    justify-content: space-around;
+    background-color: rgba(140, 0, 255, 0.719);
+    
+}
+
+.div1{
+    flex: 1;
+    font-style: italic;
+    font-size: 20px;
+    border-radius: 20px;
+}
+
+.div2{
+    display: flex;
+    justify-content: baseline;
+    padding: 30px 10px 20px 10px;
+    border-radius: 20px;
+}
+
+.d1{
+    min-height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 55px;
+    gap: 30px;
+
+}
+
+#h{
+    font-style: oblique;
+    
+}
+
+.btn{
+    background-color: rgb(10, 160, 10);
+    height: 40px;
+    font-style: oblique;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+.nav{
+    display: flex;
+    gap: 10px;
+}
+
+.nav a{
+    color: white;
+}
